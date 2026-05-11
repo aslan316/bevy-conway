@@ -84,6 +84,7 @@ enum GameState {
 #[derive(Resource, Default)]
 struct CursorCoords(Vec2);
 
+
 #[derive(Component)]
 struct Cell(usize, usize);
 
